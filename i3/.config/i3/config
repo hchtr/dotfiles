@@ -23,7 +23,7 @@ exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock -c 000000 --nofork
 
 bindsym $mod+Return exec --no-startup-id konsole
 bindsym $mod+d exec --no-startup-id rofi -font '$font $font_size' -show drun
-bindsym $mod+l exec --no-startup-id i3lock -c 000000
+bindsym $mod+l exec --no-startup-id ~/.local/bin/lockblur
 
 workspace_layout tabbed
 

@@ -1,2 +1,8 @@
 [Desktop Entry]
 DefaultProfile=hchtr.profile
+
+[General]
+ConfigVersion=1
+
+[UiSettings]
+ColorScheme=

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# deps: scrot imagemagick
+
+scrot -o /tmp/lockscreen.png
+convert /tmp/lockscreen.png -blur 0x7 /tmp/lockscreen_blur.png
+i3lock -i /tmp/lockscreen_blur.png
+rm -f /tmp/lockscreen.png /tmp/lockscreen_blur.png
