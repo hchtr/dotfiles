@@ -1,0 +1,11 @@
+table Icon
+  Caption: Steam 
+  Command: steam
+  Icon: /home/hchtr/.idesktop/icons/steam.png
+  Width: 60 
+  Height: 60 
+  X: 25
+  Y: 325
+end
+
+
